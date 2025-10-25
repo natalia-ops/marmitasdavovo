@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marmitas da Casa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #e63946;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        nav {
+            background-color: #ffb703;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e63946;
+        }
+
+        .banner {
+            background: url('https://images.unsplash.com/photo-1600891963934-9608e0b35f1d') center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2em;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        .container {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: inline-block;
+            margin: 20px;
+            padding: 20px;
+            width: 250px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #e63946;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+
+        button {
+            background-color: #ffb703;
+            color: #333;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #e9c46a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Marmitas da Casa</h1>
+        <p>Comida caseira, sabor e qualidade todos os dias!</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="banner">
+        <h2>Alimente-se bem, todos os dias!</h2>
+    </div>
+
+    <section id="sobre" class="container">
+        <h2>Sobre Nós</h2>
+        <p>Somos apaixonados por comida caseira! Nossas marmitas são preparadas com ingredientes frescos, sabor e carinho — tudo para deixar seu almoço mais gostoso e saudável.</p>
+    </section>
+
+    <section id="cardapio" class="container">
+        <h2>Cardápio da Semana</h2>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Marmita de Frango">
+            <h3>Marmita de Frango Grelhado</h3>
+            <p>Arroz, feijão, frango grelhado, legumes e salada.</p>
+            <p><strong>R$ 18,00</strong></p>
+            <button>Peça agora</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601050690597-3e0b6b8efb87" alt="Marmita de Carne">
+            <h3>Marmita de Carne Assada</h3>
+            <p>Arroz, feijão, carne assada, purê de batata e salada.</p>
+            <p><strong>R$ 20,00</strong></p>
+            <button>Peça agora</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1605475128021-1f3a58f1d982" alt="Marmita Vegetariana">
+            <h3>Marmita Vegetariana</h3>
+            <p>Arroz integral, feijão, legumes grelhados e salada.</p>
+            <p><strong>R$ 17,00</strong></p>
+            <button>Peça agora</button>
+        </div>
+    </section>
+
+    <section id="contato" class="container">
+        <h2>Contato</h2>
+        <p>📞 (11) 99999-9999</p>
+        <p>📧 contato@marmitasdacasa.com.br</p>
+        <p>📍 Rua das Flores, 123 - São Paulo, SP</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Marmitas da Casa — Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
